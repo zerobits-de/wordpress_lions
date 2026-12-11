@@ -154,7 +154,7 @@ msgstr "Von %s"
 
 #: views/components/breadcrumb.twig
 msgid "Breadcrumb"
-msgstr "Brotkrumennavigation"
+msgstr "Breadcrumb"
 
 #: views/components/pagination.twig
 msgid "Pagination"
