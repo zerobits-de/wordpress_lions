@@ -276,6 +276,19 @@
   margin: var(--section-gap) auto 0;
 }
 
+/* Phones: the container gutter plus the panel's own padding left ~40px of white
+   on each side of the text. Below 40em the panel spans the viewport and carries
+   the only gutter. */
+@media (max-width: 39.99em) {
+  .story > .container {
+    padding-inline: 0;
+  }
+
+  .story__body {
+    padding-inline: var(--container-padding);
+  }
+}
+
 .story__tags {
   display: flex;
   flex-wrap: wrap;

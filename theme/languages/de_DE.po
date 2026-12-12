@@ -1,5 +1,5 @@
 # German translation of the Lions theme.
-# Covers the strings rendered on the front page.
+# Covers all theme strings except the brand name and the missing-Composer notice.
 msgid ""
 msgstr ""
 "Project-Id-Version: Lions International Theme 1.0.2\n"
@@ -138,3 +138,170 @@ msgstr "Rechtliches"
 #: src/Content/FrontPageContent.php
 msgid "Read more"
 msgstr "Weiterlesen"
+
+#: templates/single.twig
+msgid "More stories"
+msgstr "Weitere Beiträge"
+
+#: templates/single.twig
+msgid "Tags"
+msgstr "Schlagwörter"
+
+#: views/components/post-meta.twig
+#, php-format
+msgid "By %s"
+msgstr "Von %s"
+
+#: views/components/breadcrumb.twig
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+#: views/components/pagination.twig
+msgid "Pagination"
+msgstr "Seitennavigation"
+
+#: views/components/pagination.twig
+msgid "Previous"
+msgstr "Zurück"
+
+#: views/components/pagination.twig
+msgid "Next"
+msgstr "Weiter"
+
+#: src/Controllers/IndexController.php
+msgid "Stories"
+msgstr "Beiträge"
+
+#: views/partials/post-list.twig
+msgid "There is nothing here yet. Please check back soon."
+msgstr "Hier gibt es noch nichts zu sehen. Schauen Sie bald wieder vorbei."
+
+#: templates/search.twig
+#, php-format
+msgid "Search results for “%s”"
+msgstr "Suchergebnisse für „%s“"
+
+#: templates/search.twig
+#, php-format
+msgid "%d result"
+msgid_plural "%d results"
+msgstr[0] "%d Ergebnis"
+msgstr[1] "%d Ergebnisse"
+
+#: templates/search.twig
+msgid "Nothing matched your search. Try different words or browse our stories."
+msgstr "Zu Ihrer Suche wurde nichts gefunden. Versuchen Sie andere Suchbegriffe oder stöbern Sie in unseren Beiträgen."
+
+#: templates/404.twig
+msgid "We can’t find that page"
+msgstr "Diese Seite wurde nicht gefunden"
+
+#: templates/404.twig
+msgid "The page may have moved or the address may be misspelled. Try a search, or start from one of the links below."
+msgstr "Die Seite wurde möglicherweise verschoben oder die Adresse ist falsch geschrieben. Nutzen Sie die Suche oder einen der Links unten."
+
+#: templates/404.twig
+msgid "Back to the homepage"
+msgstr "Zurück zur Startseite"
+
+#: templates/404.twig
+msgid "Browse stories"
+msgstr "Beiträge ansehen"
+
+#: templates/404.twig
+msgid "Recent stories"
+msgstr "Neueste Beiträge"
+
+#: src/Functions/Security.php
+msgid "The credentials you entered are not valid."
+msgstr "Die eingegebenen Zugangsdaten sind ungültig."
+
+#: src/Functions/Menus.php
+msgid "Primary navigation"
+msgstr "Hauptnavigation"
+
+#: src/Functions/Menus.php
+msgid "Legal links (footer)"
+msgstr "Rechtliche Links (Footer)"
+
+#: src/Functions/Customizer.php
+msgid "Heading"
+msgstr "Überschrift"
+
+#: src/Functions/Customizer.php
+msgid "Text"
+msgstr "Text"
+
+#: src/Functions/Customizer.php
+msgid "Image"
+msgstr "Bild"
+
+#: src/Functions/Customizer.php
+msgid "Category"
+msgstr "Kategorie"
+
+#: src/Functions/Customizer.php
+msgid "— None —"
+msgstr "— Keine —"
+
+#: src/Functions/Customizer.php
+msgid "Join URL"
+msgstr "URL für „Mitglied werden“"
+
+#: src/Functions/Customizer.php
+msgid "Donate URL"
+msgstr "URL für „Spenden“"
+
+#: src/Functions/Customizer.php
+msgid "Organisation name"
+msgstr "Name der Organisation"
+
+#: src/Functions/Customizer.php
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/Functions/Customizer.php
+msgid "Email"
+msgstr "E-Mail"
+
+#: src/Functions/Customizer.php
+msgid "Homepage hero"
+msgstr "Startseite: Titelbereich"
+
+#: src/Functions/Customizer.php
+#, php-format
+msgid "Up to %d background images for the homepage hero. Leave a slot empty to skip it. With more than one image they cross-fade; with none the theme placeholder is used."
+msgstr "Bis zu %d Hintergrundbilder für den Titelbereich der Startseite. Leere Felder werden übersprungen. Bei mehreren Bildern wird überblendet; ohne Bild wird der Platzhalter des Themes verwendet."
+
+#: src/Functions/Customizer.php
+#, php-format
+msgid "Background image %d"
+msgstr "Hintergrundbild %d"
+
+#: src/Functions/Customizer.php
+msgid "Homepage intro"
+msgstr "Startseite: Einleitung"
+
+#: src/Functions/Customizer.php
+msgid "The first photo block below the hero. Leave the heading or the text empty to keep the theme default; the text also falls back to the content of the \"Home\" page when it is set there. Without an image the theme placeholder is used."
+msgstr "Der erste Fotoblock unter dem Titelbereich. Lassen Sie Überschrift oder Text leer, um die Vorgabe des Themes zu behalten; der Text wird alternativ aus dem Inhalt der Seite „Home“ übernommen, wenn dort welcher hinterlegt ist. Ohne Bild wird der Platzhalter des Themes verwendet."
+
+#: src/Functions/Customizer.php
+msgid "Homepage feature blocks"
+msgstr "Startseite: Fotoblöcke"
+
+#: src/Functions/Customizer.php
+msgid "Posts in the chosen category are shown on the homepage as large photo blocks, the same layout as the intro block. Assign a post to that category to add a block; remove it to take the block away. Choose \"None\" to show no blocks at all."
+msgstr "Beiträge der gewählten Kategorie erscheinen auf der Startseite als große Fotoblöcke im selben Layout wie die Einleitung. Ordnen Sie einen Beitrag der Kategorie zu, um einen Block hinzuzufügen; entfernen Sie ihn, um den Block auszublenden. Wählen Sie „Keine“, um gar keine Blöcke anzuzeigen."
+
+#: src/Functions/Customizer.php
+msgid "Calls to action"
+msgstr "Handlungsaufrufe"
+
+#: src/Functions/Customizer.php
+msgid "Social profiles"
+msgstr "Social-Media-Profile"
+
+#: src/Functions/Customizer.php
+msgid "Contact & legal"
+msgstr "Kontakt & Rechtliches"
